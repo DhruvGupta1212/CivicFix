@@ -1,0 +1,62 @@
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #243044;
+  background: #faf8f2;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --ink: #243044;
+  --muted: #68737d;
+  --green: #287c73;
+  --green-dark: #176d66;
+  --line: #e9e5db;
+  --font-display: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  scroll-behavior: smooth;
+}
+
+.site-shell[lang='hi'] {
+  font-family:
+    'Kohinoor Devanagari', 'Noto Sans Devanagari', 'Nirmala UI', system-ui,
+    sans-serif;
+}
+
+.site-shell[lang='hi'] h1,
+.site-shell[lang='hi'] h2,
+.site-shell[lang='hi'] h3 {
+  font-family: inherit;
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+
+.site-shell[lang='hi'] .eyebrow {
+  letter-spacing: 0.1px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #d59a46;
+  outline-offset: 3px;
+}
+
+::selection {
+  color: #fff;
+  background: #287c73;
+}

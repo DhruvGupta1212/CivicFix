@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="320" y1="0" x2="320" y2="272" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DDE9E3"/>
+      <stop offset="1" stop-color="#F0E2CE"/>
+    </linearGradient>
+    <linearGradient id="road" x1="320" y1="260" x2="320" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#788183"/>
+      <stop offset="1" stop-color="#3C464A"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h640v278H0z"/>
+  <path fill="#C6B9A6" d="M35 79h159v185H35z"/>
+  <path fill="#D9CBB6" d="M201 43h156v221H201z"/>
+  <path fill="#B8AF9D" d="M366 92h233v172H366z"/>
+  <path fill="#E9DFC9" d="M56 108h25v32H56zm47 0h25v32h-25zm47 0h25v32h-25zm-94 57h25v32H56zm47 0h25v32h-25zm47 0h25v32h-25zm72-88h25v32h-25zm47 0h25v32h-25zm47 0h20v32h-20zm-94 57h25v32h-25zm47 0h25v32h-25zm47 0h20v32h-20zm94-20h25v32h-25zm47 0h25v32h-25zm47 0h25v32h-25z"/>
+  <path fill="#87927F" d="M0 240h640v38H0z"/>
+  <path fill="url(#road)" d="M0 278h640v142H0z"/>
+  <path fill="#D0C3AF" d="M0 269h640v12H0z"/>
+  <path stroke="#9D9F98" stroke-linecap="round" stroke-width="19" d="M390 223v61"/>
+  <path stroke="#727A76" stroke-linecap="round" stroke-width="27" d="M365 228h75"/>
+  <path stroke="#A2D1D1" stroke-linecap="round" stroke-width="7" d="M402 251c5 17 10 21 18 30"/>
+  <path fill="#91BDBB" d="M247 346c35-30 103-40 161-30 42 7 76 26 74 42-2 17-52 29-112 28-70-1-142-18-123-40Z"/>
+  <path fill="#B2D3CC" d="M277 349c26-15 69-22 109-17 31 4 56 13 63 23-22 17-118 20-167 8-19-5-21-9-5-14Z"/>
+  <path stroke="#E8E3D8" stroke-linecap="round" stroke-width="4" d="M318 359h76m-53 14h43"/>
+  <path fill="#6E7D6E" d="M542 224c20-35 47-39 68-4v49h-68v-45Z"/>
+  <path fill="#655943" d="M563 252h10v28h-10z"/>
+</svg>
